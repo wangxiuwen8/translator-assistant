@@ -1,7 +1,7 @@
 {
-  "versionName": "0.3.5",
-  "versionCode": 13,
-  "apkUrl": "https://github.com/wangxiuwen8/translator-assistant/releases/download/v0.3.5/game-translator-android-v0.3.5.apk",
-  "sha256": "8d889576de097d5e578f9d7b34470fd5dc0a50367915dc1d9b76a4a56f0c5055",
-  "notes": "v0.3.5：软件改名为「译屏」（原翻译助手，覆盖升级设置保留）；含意见反馈（邮件/复制/分享诊断信息）与自动更新（手动/启动检查、应用内下载带进度、SHA256 校验后安装）。"
+  "versionName": "0.3.6",
+  "versionCode": 14,
+  "apkUrl": "https://github.com/wangxiuwen8/translator-assistant/releases/download/v0.3.6/game-translator-android-v0.3.6.apk",
+  "sha256": "ab20a2c7421c1690b8c441b756924d0e271c86d5da79b2cfe314e658590d608f",
+  "notes": "v0.3.6：新增匿名使用统计（仅计数，可在设置关闭）；新增翻译历史（最近50条，可收藏生词、复制、朗读译文）；自动翻译灵敏度调节（省电/均衡/灵敏）；首次使用引导；性能优化与崩溃日志本地记录。"
 }
